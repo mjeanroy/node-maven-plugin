@@ -13,7 +13,7 @@
     "foobar": "gulp"
   },
   "dependencies": {
-    "react": "0.13.3",
+    "react": "0.14.0",
     "jquery": "2.11"
   },
   "devDependencies": {
